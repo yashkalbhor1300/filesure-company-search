@@ -6,11 +6,9 @@ A responsive company search application that helps users find and identify India
 
 
 
-\## Live Demo
+## Live Demo
 
-
-
-Coming soon.
+[Open FileSure Company Search](https://filesure-company-search-wheat-ten.vercel.app/)
 
 
 
